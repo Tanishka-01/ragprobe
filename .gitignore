@@ -1,0 +1,79 @@
+# Secrets
+.env
+*.env
+
+# Windows home directory noise — only project subdirs are tracked
+.android/
+.cache/
+.claude/
+.claude.json
+.claude.json.backup
+.conda/
+.config/
+.continuum/
+.copilot/
+.gitconfig
+.ipython/
+.m2/
+.mypy_cache/
+.pytest_cache/
+.vscode/
+.vscode-shared/
+ai-systems-takehome/
+anaconda3/
+AppData/
+battery-report.html
+Contacts/
+Desktop/
+Documents/
+Downloads/
+Favorites/
+IntelGraphicsProfiles/
+Links/
+Music/
+NTUSER*
+ntuser*
+OneDrive/
+Pictures/
+Saved Games/
+Searches/
+Videos/
+
+# Large data / outputs — not tracked in repo
+data/
+reports/
+models/
+debug/
+
+# ChromaDB on-disk store
+.chroma/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Build / dist
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Test caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checker
+.mypy_cache/
+
+# OS
+.DS_Store
+Thumbs.db
