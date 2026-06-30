@@ -9,7 +9,7 @@ description = "Adversarial eval framework that stress-tests any RAG pipeline acr
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "RAGProbe Contributors" }]
+authors = [{ name = "Tanishka Wani", email = "tanishkaa163@gmail.com" }]
 keywords = ["rag", "evaluation", "llm", "adversarial", "testing", "langgraph"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -43,7 +43,14 @@ dependencies = [
     "numpy>=1.26.0",
 ]
 
+[project.urls]
+Repository = "https://github.com/Tanishka-01/ragprobe"
+
 [project.optional-dependencies]
+examples = [
+    "langchain-core>=1.4.0",   # pulled transitively by langgraph; explicit here for examples/
+    "langchain-openai>=0.1.0",
+]
 dev = [
     "pytest>=8.0.0",
     "pytest-asyncio>=0.23.0",
